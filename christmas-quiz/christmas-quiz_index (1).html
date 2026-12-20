@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#191d45">
+    <meta name="description" content="Une petite surprise de Noël, rien que pour nous deux.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>Notre petit Noël magique ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="night-sky" aria-hidden="true">
+      <div class="stars"></div>
+      <div class="snowfall"></div>
+      <span class="sky-heart heart-one">♥</span>
+      <span class="sky-heart heart-two">♥</span>
+      <span class="sky-heart heart-three">♥</span>
+    </div>
+
+    <div class="magic-overlay" aria-hidden="true"></div>
+
+    <main class="journey" id="journey">
+      <section class="page page-welcome is-active" data-page="0" aria-labelledby="welcome-title">
+        <div class="eyebrow"><span>✦</span> une surprise rien que pour toi <span>✦</span></div>
+        <article class="card welcome-card">
+          <div class="bow" aria-hidden="true"><span></span><i></i><b></b></div>
+          <div class="bunny-scene" aria-hidden="true">
+            <span class="bunny-sparkle sparkle-left">✧</span>
+            <svg class="bunny" viewBox="0 0 180 190" role="img">
+              <ellipse cx="70" cy="48" rx="18" ry="43" fill="#fffdf8" stroke="#e8d8ca" stroke-width="3" transform="rotate(-12 70 48)"/>
+              <ellipse cx="112" cy="46" rx="18" ry="43" fill="#fffdf8" stroke="#e8d8ca" stroke-width="3" transform="rotate(13 112 46)"/>
+              <ellipse cx="70" cy="49" rx="8" ry="29" fill="#f3b7be" transform="rotate(-12 70 49)"/>
+              <ellipse cx="112" cy="47" rx="8" ry="29" fill="#f3b7be" transform="rotate(13 112 47)"/>
+              <ellipse cx="91" cy="123" rx="53" ry="48" fill="#fffdf8" stroke="#e8d8ca" stroke-width="3"/>
+              <ellipse cx="74" cy="112" rx="4" ry="5" fill="#382a35"/>
+              <ellipse cx="108" cy="112" rx="4" ry="5" fill="#382a35"/>
+              <ellipse cx="65" cy="124" rx="9" ry="5" fill="#f4b4bb" opacity=".8"/>
+              <ellipse cx="117" cy="124" rx="9" ry="5" fill="#f4b4bb" opacity=".8"/>
+              <path d="M88 122q3-4 6 0-3 5-6 0m3 1q-5 9-10 2m10-2q5 7 10 1" fill="none" stroke="#8b0000" stroke-linecap="round" stroke-width="2"/>
+              <path d="M48 148q43 26 86 0l-7 23H55z" fill="#8b0000"/>
+              <path d="M85 150l8 9 8-9-8-7z" fill="#fff9f2"/>
+              <circle cx="92" cy="164" r="8" fill="#8b0000"/>
+              <path d="M92 164q-16-16-22-5 1 11 22 5m0 0q16-16 22-5-1 11-22 5" fill="#b30c22" stroke="#8b0000" stroke-width="2"/>
+              <path d="M93 177v8m-8-4 8 4 8-4" stroke="#8b0000" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <span class="bunny-sparkle sparkle-right">✦</span>
+          </div>
+          <p class="card-kicker">pour mon petit flocon</p>
+          <h1 id="welcome-title">A little Christmas<br>surprise for you <span>❤️</span></h1>
+          <div class="message-area">
+            <span class="message-heart" aria-hidden="true">♥</span>
+            <p>Joyeux Noël, mon amour. J’ai préparé un petit voyage au cœur de nos souvenirs… juste toi et moi, sous les étoiles. ✨</p>
+          </div>
+          <button class="primary-button" type="button" data-next="1">Start the quiz <span aria-hidden="true">❤️</span></button>
+          <p class="tiny-note">un petit moment doux à partager <span>♡</span></p>
+        </article>
+        <div class="page-number" aria-label="Page 1 sur 4"><span>01</span> <i></i> 04</div>
+      </section>
+
+      <section class="page" data-page="1" aria-labelledby="identity-title" hidden>
+        <div class="eyebrow"><span>✦</span> toi &amp; moi <span>✦</span></div>
+        <article class="card form-card">
+          <div class="card-decoration" aria-hidden="true">❧</div>
+          <p class="card-kicker">les deux étoiles de cette histoire</p>
+          <h1 id="identity-title">Our little Christmas<br>story <span>❤️</span></h1>
+          <p class="intro-copy">Before we begin, let's remember the two people this story is about...</p>
+          <form id="identity-form" novalidate>
+            <div class="field-pair">
+              <label class="field">
+                <span>Your name <i aria-hidden="true">♥</i></span>
+                <input name="yourName" type="text" autocomplete="given-name" placeholder="Ton joli prénom" required>
+              </label>
+              <label class="field">
+                <span>Your date of birth <i aria-hidden="true">♥</i></span>
+                <input name="yourBirthday" type="date" autocomplete="bday" required>
+              </label>
+            </div>
+            <div class="field-pair">
+              <label class="field">
+                <span>My name <i aria-hidden="true">♥</i></span>
+                <input name="myName" type="text" placeholder="Mon joli prénom" required>
+              </label>
+              <label class="field">
+                <span>My date of birth <i aria-hidden="true">♥</i></span>
+                <input name="myBirthday" type="date" required>
+              </label>
+            </div>
+            <p class="form-note"><span aria-hidden="true">🔒</span> Ces informations restent ici, sur cet appareil.</p>
+            <p class="form-error" id="form-error" role="alert" hidden>Remplis les quatre petits champs pour continuer ❤️</p>
+            <button class="primary-button" type="submit">Continue <span aria-hidden="true">❤️</span></button>
+          </form>
+        </article>
+        <div class="page-number" aria-label="Page 2 sur 4"><span>02</span> <i></i> 04</div>
+      </section>
+
+      <section class="page" data-page="2" aria-labelledby="meeting-title" hidden>
+        <div class="eyebrow"><span>✦</span> le début de nous <span>✦</span></div>
+        <article class="card quiz-card">
+          <div class="quiz-topline"><span>notre histoire</span><span class="mini-hearts" aria-hidden="true">♥ ♥ ♥</span></div>
+          <div class="mini-bow" aria-hidden="true">🎀</div>
+          <p class="card-kicker">un souvenir tout doux</p>
+          <h1 id="meeting-title">Notre première<br>rencontre <span>❤️</span></h1>
+          <p class="question">Grâce à qui nous sommes-nous rencontrés&nbsp;?</p>
+          <div class="answer-list" role="group" aria-label="Choisis une réponse">
+            <button class="answer-button" type="button" data-question="meeting" data-answer="A"><span class="answer-letter">A.</span> Grâce à Monsieur Mangeot, au collège <span>❤️</span></button>
+            <button class="answer-button" type="button" data-question="meeting" data-answer="B"><span class="answer-letter">B.</span> Grâce à un jeu vidéo <span>🎮</span></button>
+            <button class="answer-button" type="button" data-question="meeting" data-answer="C"><span class="answer-letter">C.</span> Grâce à Internet <span>🌐</span></button>
+            <button class="answer-button" type="button" data-question="meeting" data-answer="D"><span class="answer-letter">D.</span> Grâce à des amis en commun <span>💌</span></button>
+          </div>
+          <p class="answer-feedback" data-feedback="meeting" aria-live="polite"></p>
+          <button class="primary-button next-button" type="button" data-next="3" hidden>Page suivante <span aria-hidden="true">→</span></button>
+        </article>
+        <div class="page-number" aria-label="Page 3 sur 4"><span>03</span> <i></i> 04</div>
+      </section>
+
+      <section class="page" data-page="3" aria-labelledby="kiss-title" hidden>
+        <div class="eyebrow"><span>✦</span> un instant rien qu’à nous <span>✦</span></div>
+        <article class="card quiz-card">
+          <div class="quiz-topline"><span>notre histoire</span><span class="mini-hearts" aria-hidden="true">♥ ♥ ♥</span></div>
+          <div class="mini-bow" aria-hidden="true">🎀</div>
+          <p class="card-kicker">un souvenir à garder près du cœur</p>
+          <h1 id="kiss-title">Notre premier<br>bisou <span>❤️</span></h1>
+          <p class="question">Où a-t-on échangé notre premier bisou&nbsp;?</p>
+          <div class="answer-list" role="group" aria-label="Choisis une réponse">
+            <button class="answer-button" type="button" data-question="kiss" data-answer="A"><span class="answer-letter">A.</span> Au jardin public, à la 3e entrée <span>❤️</span></button>
+            <button class="answer-button" type="button" data-question="kiss" data-answer="B"><span class="answer-letter">B.</span> Au collège</button>
+            <button class="answer-button" type="button" data-question="kiss" data-answer="C"><span class="answer-letter">C.</span> Devant chez elle</button>
+            <button class="answer-button" type="button" data-question="kiss" data-answer="D"><span class="answer-letter">D.</span> Devant chez lui</button>
+          </div>
+          <p class="answer-feedback" data-feedback="kiss" aria-live="polite"></p>
+          <button class="primary-button next-button" id="finish-button" type="button" hidden>Continuer <span aria-hidden="true">❤️</span></button>
+          <div class="ending-note" id="ending-note" hidden aria-live="polite">
+            <span class="ending-sparkles" aria-hidden="true">✦ ♥ ✦</span>
+            <p>Et notre plus belle aventure continue…</p>
+            <p class="ending-names" id="ending-names"></p>
+            <span class="ending-sparkles" aria-hidden="true">♡ ❄ ♡</span>
+          </div>
+        </article>
+        <div class="page-number" aria-label="Page 4 sur 4"><span>04</span> <i></i> 04</div>
+      </section>
+    </main>
+    <footer class="site-footer">fait avec tout mon amour <span aria-hidden="true">♥</span></footer>
+  </body>
+</html>
